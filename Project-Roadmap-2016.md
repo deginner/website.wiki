@@ -19,6 +19,8 @@ To make development easier, a standard application framework has been developed 
 | Name           | Function        |  Status | Link                               |  
 |----------------|-----------------|---------|------------------------------------|
 | Swagger        | API Specification | Stable | http://swagger.io |
+| flask-swagger   | swagger spec generator     | Stable | https://github.com/gangverk/flask-swagger |
+| alchemyjsonschema   | json schema generator     | Stable | https://github.com/podhmo/alchemyjsonschema |
 | bitjws         | Authentication  | Stable | https://github.com/deginner/bitjws |
 | bravado-bitjws | Python Client   | Stable | https://github.com/deginner/bravado-bitjws |
 | flask-bitjws   | HTTP Server     | Stable | https://github.com/deginner/flask-bitjws |
