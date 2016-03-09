@@ -41,6 +41,7 @@ The first of Deginner's packages to launch, the CTM track has a collection of to
 | lamassu-admin        | Fork of the Lamassu Admin repo adding Dash support and generic features. | Experimental | https://github.com/deginner/lamassu-admin |
 | lamassu-server        | Fork of the Lamassu Server repo adding Dash support and generic features. | Experimental | https://github.com/deginner/lamassu-server |
 | lamassu-dash        | Trade, Ticker, and Wallet plugins for Dash | Experimental | https://github.com/deginner/lamassu-dash |
+| coinapult-lamassu   | Trade, Ticke, and Wallet plugins for Coinapult | Stable | https://github.com/coinapult/lamassu-coinapult |
 
 Additionally, the following business-related projects are on the CTM track.
 
