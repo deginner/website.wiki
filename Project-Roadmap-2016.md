@@ -1,6 +1,6 @@
 # Deginner Roadmap
 
-By agreement, the following modular components need to be built and maintained by Deginner, or high quality, open source substitutes must be found and certified.  
+By agreement, the following modular components need to be built and maintained by Deginner, or high quality, open source substitutes must be found and certified. In all monetary use cases, Dash, Bitcoin, and USD support are expected as a minimum feature set.
 
  + Flexible wallet UI for forking
  + Cosigner
